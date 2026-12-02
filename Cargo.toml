@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["engine", "vendor/sampler-core"]
+
+[workspace.dependencies]
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683", default-features = false }
+clap-sys = { git = "https://github.com/glowcoil/clap-sys", rev = "25d7f53fdb6363ad63fbd80049cb7a42a97ac156" }
+hound = "3.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+libc = "0.2"
+
+[profile.release]
+lto = false

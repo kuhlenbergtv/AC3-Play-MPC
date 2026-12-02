@@ -1,0 +1,20 @@
+{
+  "art": "html",
+  "build": {
+    "cflags": ["-Ivst/src"],
+    "libs": ["vst/native/libac3play_engine.a", "-lm"],
+    "root": "..",
+    "sources": ["vst/src/ac3play_engine.c"]
+  },
+  "defines": {"HAS_SONG_POS": 1, "MODULE_SUBDIR": "\"engine\"", "PARAM_TEXT_MAX": 128, "SAMPLE_ACCURATE": 1},
+  "layout": "layout.conf",
+  "name": "AC3 Play",
+  "params": "params.json",
+  "presets": "presets.json",
+  "so": "ac3play.so",
+  "targets": ["armv7", "aarch64"],
+  "tile": "art/tile.png",
+  "uid": "AC3P",
+  "vendor": "AC3 Technologies",
+  "version": 100
+}

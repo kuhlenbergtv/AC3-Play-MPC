@@ -1,0 +1,15 @@
+[package]
+name = "ac3play-engine"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+nih_plug = { workspace = true }
+sampler-core = { path = "../vendor/sampler-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+libc = { workspace = true }
+hound = { workspace = true }

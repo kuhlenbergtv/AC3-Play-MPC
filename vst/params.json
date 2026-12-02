@@ -1,0 +1,339 @@
+{
+ "name": "AC3 Play",
+ "params": [
+  {
+   "key": "root",
+   "name": "Storage Root",
+   "default": 1,
+   "options": [
+    "Favourites",
+    "Library",
+    "Internal",
+    "Card / USB"
+   ]
+  },
+  {
+   "key": "folder_sel",
+   "name": "Folder",
+   "default": 0,
+   "min": 0,
+   "max": 255,
+   "display": "int",
+   "nudge_pct": 10
+  },
+  {
+   "key": "inst_sel",
+   "name": "Instrument",
+   "default": 0,
+   "min": 0,
+   "max": 2047,
+   "display": "int",
+   "nudge_pct": 10
+  },
+  {
+   "key": "fmt_filter",
+   "name": "Format Filter",
+   "default": 0,
+   "options": [
+    "All formats",
+    "SFZ",
+    "Decent Sampler"
+   ]
+  },
+  {
+   "key": "load_btn",
+   "name": "Load",
+   "default": 0,
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "up_btn",
+   "name": "Up",
+   "default": 0,
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "rescan",
+   "name": "Rescan",
+   "default": 0,
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "fav_btn",
+   "name": "Favourite",
+   "default": 0,
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "row_1",
+   "name": "Row 1",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "row_2",
+   "name": "Row 2",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "row_3",
+   "name": "Row 3",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "row_4",
+   "name": "Row 4",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "row_5",
+   "name": "Row 5",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "row_6",
+   "name": "Row 6",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "row_7",
+   "name": "Row 7",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "row_8",
+   "name": "Row 8",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "path_text",
+   "name": "Path",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "status_text",
+   "name": "Status",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "crumb_text",
+   "name": "Folder",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "footer_text",
+   "name": "Footer",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "np_name",
+   "name": "Now Playing",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "np_fmt",
+   "name": "Format",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "fact_zones",
+   "name": "Zones",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "fact_layers",
+   "name": "Layers",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "fact_ram",
+   "name": "In RAM",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "fact_load",
+   "name": "Load Time",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "keymap_text",
+   "name": "Key Map",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "level_db",
+   "name": "Level dB",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "level",
+   "name": "Level",
+   "default": 0,
+   "min": 0,
+   "max": 1,
+   "live": true
+  },
+  {
+   "key": "volume",
+   "name": "Volume",
+   "default": 71,
+   "min": 0,
+   "max": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "pan",
+   "name": "Pan",
+   "default": 0,
+   "min": -50,
+   "max": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "transpose",
+   "name": "Transpose",
+   "default": 0,
+   "min": -24,
+   "max": 24,
+   "dynamic_display": true
+  },
+  {
+   "key": "tune",
+   "name": "Tune",
+   "default": 0,
+   "min": -100,
+   "max": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "cutoff",
+   "name": "Cutoff",
+   "default": 100,
+   "min": 0,
+   "max": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "reso",
+   "name": "Reso",
+   "default": 0,
+   "min": 0,
+   "max": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "attack",
+   "name": "Attack",
+   "default": 2,
+   "min": 0,
+   "max": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "decay",
+   "name": "Decay",
+   "default": 25,
+   "min": 0,
+   "max": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "sustain",
+   "name": "Sustain",
+   "default": 100,
+   "min": 0,
+   "max": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "release",
+   "name": "Release",
+   "default": 20,
+   "min": 0,
+   "max": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "vel_curve",
+   "name": "Velocity Curve",
+   "default": 1,
+   "options": [
+    "Soft",
+    "Normal",
+    "Hard"
+   ]
+  },
+  {
+   "key": "glide",
+   "name": "Glide",
+   "default": 0,
+   "min": 0,
+   "max": 500,
+   "display": "int",
+   "unit": "ms",
+   "nudge_pct": 10
+  },
+  {
+   "key": "polyphony",
+   "name": "Polyphony",
+   "default": 3,
+   "options": [
+    "8",
+    "16",
+    "24",
+    "32"
+   ]
+  },
+  {
+   "key": "info_l1",
+   "name": "Info 1",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "info_l2",
+   "name": "Info 2",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "info_l3",
+   "name": "Info 3",
+   "default": 0,
+   "display": "string"
+  },
+  {
+   "key": "info_l4",
+   "name": "Info 4",
+   "default": 0,
+   "display": "string"
+  }
+ ]
+}

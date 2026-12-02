@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DecentSampler minVersion="1.0.0">
+  <groups attack="0.35" decay="0.0" sustain="1.0" release="1.2">
+    <group name="Demo Pad">
+      <sample path="samples-pad/pad_48.wav" loNote="42" hiNote="53" rootNote="48" loopStart="0" loopEnd="176400" loopEnabled="true"/>
+      <sample path="samples-pad/pad_60.wav" loNote="54" hiNote="65" rootNote="60" loopStart="0" loopEnd="176400" loopEnabled="true"/>
+      <sample path="samples-pad/pad_72.wav" loNote="66" hiNote="77" rootNote="72" loopStart="0" loopEnd="176400" loopEnabled="true"/>
+    </group>
+  </groups>
+</DecentSampler>

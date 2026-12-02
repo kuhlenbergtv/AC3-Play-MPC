@@ -1,0 +1,22 @@
+// AC3 Play demo keys - two velocity layers, minor-third roots
+<control> default_path=samples-keys/
+
+<group> ampeg_attack=0.002 ampeg_decay=2.8 ampeg_sustain=0 ampeg_release=0.12
+<region> sample=keys_48_soft.wav key=48 lokey=45 hikey=52 lovel=0 hivel=80
+<region> sample=keys_48_hard.wav key=48 lokey=45 hikey=52 lovel=81 hivel=127
+
+<group> ampeg_attack=0.002 ampeg_decay=2.8 ampeg_sustain=0 ampeg_release=0.12
+<region> sample=keys_55_soft.wav key=55 lokey=52 hikey=59 lovel=0 hivel=80
+<region> sample=keys_55_hard.wav key=55 lokey=52 hikey=59 lovel=81 hivel=127
+
+<group> ampeg_attack=0.002 ampeg_decay=2.8 ampeg_sustain=0 ampeg_release=0.12
+<region> sample=keys_62_soft.wav key=62 lokey=59 hikey=66 lovel=0 hivel=80
+<region> sample=keys_62_hard.wav key=62 lokey=59 hikey=66 lovel=81 hivel=127
+
+<group> ampeg_attack=0.002 ampeg_decay=2.8 ampeg_sustain=0 ampeg_release=0.12
+<region> sample=keys_69_soft.wav key=69 lokey=66 hikey=73 lovel=0 hivel=80
+<region> sample=keys_69_hard.wav key=69 lokey=66 hikey=73 lovel=81 hivel=127
+
+<group> ampeg_attack=0.002 ampeg_decay=2.8 ampeg_sustain=0 ampeg_release=0.12
+<region> sample=keys_76_soft.wav key=76 lokey=73 hikey=80 lovel=0 hivel=80
+<region> sample=keys_76_hard.wav key=76 lokey=73 hikey=80 lovel=81 hivel=127

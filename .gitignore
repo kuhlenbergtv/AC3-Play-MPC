@@ -1,0 +1,5 @@
+/target/
+/dist/
+/vst/build/
+/vst/native/
+*.so

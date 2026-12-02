@@ -1,0 +1,12 @@
+AC3 Play
+Copyright (c) 2026 AC3 Technologies. All rights reserved.
+
+AC3 Play is an instrument player plug-in for Akai MPC standalone
+hardware, published by AC3 Technologies. The plug-in browses and plays
+instrument files that you supply (SFZ and Decent Sampler presets in
+this version) from your own storage, in place; it does not include,
+copy or convert any third-party library content. Instrument files and
+samples you load remain the property of their respective owners and
+are used at your direction on your own device.
+
+Encrypted library formats are not supported and are refused by design.
