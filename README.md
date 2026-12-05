@@ -1,3 +1,5 @@
+![AC3 Play — face](vst/art/bg_ac3play.jpg)
+
 # AC3 Play — MPC instrument player
 
 **AC3 Play** (AC3 Technologies) is a player plug-in for MPC standalone
